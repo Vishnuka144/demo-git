@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Kerala</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Kerala</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#attractions">Attractions</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="introduction">
+        <h2>About Kerala</h2>
+        <p>Kerala, known as "God's Own Country," is famous for its breathtaking backwaters, lush greenery, and rich cultural heritage. Explore the beauty and tranquility of this unique destination.</p>
+    </section>
+
+    <section id="attractions">
+        <h2>Top Attractions</h2>
+        <ul>
+            <li><strong>Backwaters:</strong> Experience the serene backwaters of Alleppey.</li>
+            <li><strong>Tea Plantations:</strong> Visit the beautiful tea gardens of Munnar.</li>
+            <li><strong>Wildlife Sanctuaries:</strong> Explore the diverse wildlife in Periyar National Park.</li>
+            <li><strong>Cultural Festivals:</strong> Attend the famous Onam festival celebrated with great enthusiasm.</li>
+        </ul>
+    </section>
+
+    <section id="culture">
+        <h2>Kerala Culture</h2>
+        <p>Kerala boasts a rich tapestry of culture that includes traditional arts, music, and dance forms such as Kathakali and Mohiniyattam. The cuisine, known for its use of spices and coconut, offers a delightful experience.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or would like to know more about Kerala, feel free to reach out!</p>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Explore Kerala. All rights reserved.</p>
+    </footer>
+</body>
+</html>
